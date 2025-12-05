@@ -1,0 +1,13 @@
+html,
+body {
+  overflow-x: hidden;
+  /* sem background-color aqui; Tailwind controla o tema */
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.font-neocubeLike {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
